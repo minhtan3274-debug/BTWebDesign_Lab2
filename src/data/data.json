@@ -1,0 +1,338 @@
+[
+  {
+    "id": "TASK-1001",
+    "title": "Thiết kế giao diện Design System với Tailwind CSS",
+    "description": "Xây dựng bảng mã màu Emerald chuẩn mực, định nghĩa các token typography và thành phần nút bấm tái sử dụng.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "category": "UI/UX",
+    "assignee": {
+      "name": "Trần Anh Quân",
+      "email": "quan.ta@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 3500000,
+    "dueDate": "2026-12-05",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "TASK-1002",
+    "title": "Xây dựng bộ lọc công việc nâng cao đa tiêu chí",
+    "description": "Cho phép người dùng lọc công việc kết hợp giữa từ khóa tìm kiếm, trạng thái nhiệm vụ và mức độ ưu tiên.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "category": "Frontend",
+    "assignee": {
+      "name": "Nguyễn Hoàng Nam",
+      "email": "nam.nh@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 4200000,
+    "dueDate": "2026-12-07",
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "TASK-1003",
+    "title": "Cấu hình chuẩn Accessibility WCAG 2.1 AA",
+    "description": "Bổ sung aria-label cho các icon button, kiểm tra tỷ lệ tương phản chữ và kiểm thử phím bấm bàn phím.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "category": "Compliance",
+    "assignee": {
+      "name": "Lê Thị Mai",
+      "email": "mai.lt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2800000,
+    "dueDate": "2026-12-09",
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "TASK-1004",
+    "title": "Tích hợp tính năng bẫy tiêu điểm (Focus Trap) cho Modal",
+    "description": "Giữ con trỏ focus tuần hoàn bên trong Modal khi mở và lắng nghe sự kiện phím Escape để đóng nhanh.",
+    "status": "TODO",
+    "priority": "HIGH",
+    "category": "Frontend",
+    "assignee": {
+      "name": "Phạm Quốc Bảo",
+      "email": "bao.pq@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1800000,
+    "dueDate": "2026-12-10",
+    "createdAt": "2026-11-23"
+  },
+  {
+    "id": "TASK-1005",
+    "title": "Soạn thảo tài liệu hướng dẫn sử dụng bảng Kanban",
+    "description": "Viết file README chi tiết hướng dẫn thao tác thêm, sửa, xóa, kéo thả và chuyển đổi trạng thái thẻ công việc.",
+    "status": "TODO",
+    "priority": "LOW",
+    "category": "Docs",
+    "assignee": {
+      "name": "Vũ Hải Đăng",
+      "email": "dang.vh@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1200000,
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-11-24"
+  },
+  {
+    "id": "TASK-1006",
+    "title": "Lập trình chức năng chuyển trạng thái thẻ công việc",
+    "description": "Tạo menu thao tác nhanh cho phép chuyển trạng thái giữa Cần làm, Đang làm, Đang duyệt và Hoàn thành.",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH",
+    "category": "Frontend",
+    "assignee": {
+      "name": "Đặng Thu Thảo",
+      "email": "thao.dt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 5000000,
+    "dueDate": "2026-12-04",
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "TASK-1007",
+    "title": "Đồng bộ hóa dữ liệu CRUD tức thì vào LocalStorage",
+    "description": "Xây dựng hook quản lý state cục bộ tự động lưu vết các thay đổi dữ liệu vào bộ nhớ trình duyệt.",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH",
+    "category": "State Management",
+    "assignee": {
+      "name": "Hoàng Minh Trí",
+      "email": "tri.hm@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 3200000,
+    "dueDate": "2026-12-06",
+    "createdAt": "2026-11-19"
+  },
+  {
+    "id": "TASK-1008",
+    "title": "Tối ưu hóa khả năng hiển thị đáp ứng trên điện thoại di động",
+    "description": "Áp dụng layout chuyển tab cột linh hoạt cho màn hình nhỏ dưới 640px đảm bảo thao tác ngón tay mượt mà.",
+    "status": "IN_PROGRESS",
+    "priority": "MEDIUM",
+    "category": "Mobile",
+    "assignee": {
+      "name": "Bùi Văn Hùng",
+      "email": "hung.bv@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2900000,
+    "dueDate": "2026-12-08",
+    "createdAt": "2026-11-20"
+  },
+  {
+    "id": "TASK-1009",
+    "title": "Xây dựng Form thêm mới công việc có kiểm tra tính hợp lệ",
+    "description": "Kiểm tra bắt buộc nhập tiêu đề, xác thực định dạng email người phụ trách và số tiền dự toán hợp lý.",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH",
+    "category": "Frontend",
+    "assignee": {
+      "name": "Trần Phương Linh",
+      "email": "linh.tp@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 3800000,
+    "dueDate": "2026-12-07",
+    "createdAt": "2026-11-21"
+  },
+  {
+    "id": "TASK-1010",
+    "title": "Thiết lập trang chi tiết công việc với React Router v6",
+    "description": "Tạo route `/item/:id` hỗ trợ liên kết sâu bằng thẻ `<Link>`, cho phép chia sẻ URL chi tiết nhiệm vụ.",
+    "status": "IN_PROGRESS",
+    "priority": "MEDIUM",
+    "category": "Routing",
+    "assignee": {
+      "name": "Ngô Gia Huy",
+      "email": "huy.ng@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2500000,
+    "dueDate": "2026-12-11",
+    "createdAt": "2026-11-22"
+  },
+  {
+    "id": "TASK-1011",
+    "title": "Kiểm tra chất lượng mã nguồn với TypeScript Strict Mode",
+    "description": "Rà soát toàn bộ dự án đảm bảo không có cảnh báo nào, cấm hoàn toàn kiểu `any` theo yêu cầu.",
+    "status": "REVIEW",
+    "priority": "HIGH",
+    "category": "Quality Assurance",
+    "assignee": {
+      "name": "Lý Gia Hân",
+      "email": "han.lg@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2200000,
+    "dueDate": "2026-12-03",
+    "createdAt": "2026-11-15"
+  },
+  {
+    "id": "TASK-1012",
+    "title": "Đánh giá hiệu năng và điểm số kiểm thử Lighthouse Mobile",
+    "description": "Kiểm tra chỉ số Performance >= 70, Accessibility >= 90 và Best Practices >= 90 trên thiết bị mô phỏng.",
+    "status": "REVIEW",
+    "priority": "HIGH",
+    "category": "Performance",
+    "assignee": {
+      "name": "Võ Thanh Tùng",
+      "email": "tung.vt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 3100000,
+    "dueDate": "2026-12-04",
+    "createdAt": "2026-11-16"
+  },
+  {
+    "id": "TASK-1013",
+    "title": "Rà soát trải nghiệm đóng mở Modal chi tiết bằng bàn phím",
+    "description": "Đảm bảo người dùng có thể dùng Tab để duyệt các trường và nhấn Escape để đóng cửa sổ mà không bị mất focus.",
+    "status": "REVIEW",
+    "priority": "MEDIUM",
+    "category": "UX Review",
+    "assignee": {
+      "name": "Đỗ Thu Trang",
+      "email": "trang.dt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1900000,
+    "dueDate": "2026-12-05",
+    "createdAt": "2026-11-17"
+  },
+  {
+    "id": "TASK-1014",
+    "title": "Kiểm tra hộp thoại xác nhận khi xóa công việc",
+    "description": "Bảo đảm người dùng nhận được cảnh báo xác nhận rõ ràng trước khi xóa vĩnh viễn thẻ khỏi bộ nhớ.",
+    "status": "REVIEW",
+    "priority": "MEDIUM",
+    "category": "Frontend",
+    "assignee": {
+      "name": "Trịnh Quốc Hưng",
+      "email": "hung.tq@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1528892952291-009c663ce843?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1600000,
+    "dueDate": "2026-12-06",
+    "createdAt": "2026-11-18"
+  },
+  {
+    "id": "TASK-1015",
+    "title": "Kiểm thử tự động 4 hàm tiện ích với Vitest",
+    "description": "Đảm bảo cả 6 test case mẫu từ đề bài chạy đạt 100% không chỉnh sửa file utils.test.ts.",
+    "status": "REVIEW",
+    "priority": "HIGH",
+    "category": "Testing",
+    "assignee": {
+      "name": "Trần Anh Quân",
+      "email": "quan.ta@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2700000,
+    "dueDate": "2026-12-02",
+    "createdAt": "2026-11-14"
+  },
+  {
+    "id": "TASK-1016",
+    "title": "Tạo cấu trúc thư mục dự án và tệp cấu hình theo quy chuẩn",
+    "description": "Khởi tạo thư mục src/assets, src/components, src/pages, src/data và file tailwind.config.js theo quy định.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "category": "DevOps",
+    "assignee": {
+      "name": "Nguyễn Hoàng Nam",
+      "email": "nam.nh@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2000000,
+    "dueDate": "2026-11-28",
+    "createdAt": "2026-11-10"
+  },
+  {
+    "id": "TASK-1017",
+    "title": "Triển khai hàm định dạng tiền tệ formatCurrency chuẩn Việt Nam",
+    "description": "Hàm trả về chuỗi tiền tệ định dạng với dấu chấm phân cách hàng nghìn và ký hiệu tiền tệ ₫ hoặc VND.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "category": "Utility",
+    "assignee": {
+      "name": "Lê Thị Mai",
+      "email": "mai.lt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1500000,
+    "dueDate": "2026-11-29",
+    "createdAt": "2026-11-11"
+  },
+  {
+    "id": "TASK-1018",
+    "title": "Triển khai hàm cắt ngắn chuỗi văn bản truncateText",
+    "description": "Cắt ngắn chuỗi vượt quá độ dài quy định và tự động gắn thêm dấu ba chấm vào cuối chuỗi.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "category": "Utility",
+    "assignee": {
+      "name": "Phạm Quốc Bảo",
+      "email": "bao.pq@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1200000,
+    "dueDate": "2026-11-29",
+    "createdAt": "2026-11-12"
+  },
+  {
+    "id": "TASK-1019",
+    "title": "Triển khai hàm xác thực định dạng địa chỉ email hợp lệ",
+    "description": "Sử dụng biểu thức chính quy chuẩn kiểm tra cấu trúc email có đầy đủ tên miền và ký tự @.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "category": "Utility",
+    "assignee": {
+      "name": "Đặng Thu Thảo",
+      "email": "thao.dt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1400000,
+    "dueDate": "2026-11-30",
+    "createdAt": "2026-11-13"
+  },
+  {
+    "id": "TASK-1020",
+    "title": "Xây dựng hàm debounce generic an toàn kiểu cho ô tìm kiếm",
+    "description": "Trì hoãn việc thực thi hàm liên tục giúp giảm thiểu tần suất render khi người dùng gõ từ khóa.",
+    "status": "DONE",
+    "priority": "HIGH",
+    "category": "Utility",
+    "assignee": {
+      "name": "Hoàng Minh Trí",
+      "email": "tri.hm@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 2600000,
+    "dueDate": "2026-11-30",
+    "createdAt": "2026-11-14"
+  },
+  {
+    "id": "TASK-1021",
+    "title": "Thiết lập cấu hình hosting và chuẩn bị triển khai thực tế",
+    "description": "Cấu hình build static output sẵn sàng để đẩy lên Netlify hoặc Vercel cho link truy cập công khai.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "category": "Deployment",
+    "assignee": {
+      "name": "Võ Thanh Tùng",
+      "email": "tung.vt@devmail.com",
+      "avatar": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=100&auto=format&fit=crop&q=80"
+    },
+    "estimatedBudget": 1800000,
+    "dueDate": "2026-11-30",
+    "createdAt": "2026-11-15"
+  }
+]
