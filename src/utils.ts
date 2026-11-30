@@ -21,13 +21,13 @@ export function validateEmail(email: string): boolean {
   return emailRegex.test(email);
 }
 
-export function debounce<T extends (...args: any[]) => void>(
+export function debounce<T extends (...args: unknown[]) => void>(
   fn: T,
   delay: number
-): T {
+): (...args: Parameters<T>) => void {
   let timeoutId: ReturnType<typeof setTimeout> | undefined;
 
-  const debounced = function (this: unknown, ...args: Parameters<T>) {
+  return function (this: unknown, ...args: Parameters<T>): void {
     if (timeoutId !== undefined) {
       clearTimeout(timeoutId);
     }
@@ -35,6 +35,4 @@ export function debounce<T extends (...args: any[]) => void>(
       fn.apply(this, args);
     }, delay);
   };
-
-  return debounced as unknown as T;
 }
