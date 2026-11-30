@@ -3,8 +3,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
+  base: '/BTWebDesign_Lab2/',
   plugins: [react()],
-  base: '/6651071067-lab2-kanban-task-manager/',
   test: {
     globals: true,
     environment: 'jsdom',
