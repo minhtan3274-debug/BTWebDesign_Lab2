@@ -1,8 +1,18 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { TaskProvider } from './context/TaskContext';
+import { ListPage } from './pages/ListPage';
+import { DetailPage } from './pages/DetailPage';
+
 export function App() {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-800">
-      <h1 className="text-2xl font-bold text-brand-600">Kanban Board</h1>
-    </div>
+    <TaskProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<ListPage />} />
+          <Route path="/item/:id" element={<DetailPage />} />
+        </Routes>
+      </BrowserRouter>
+    </TaskProvider>
   );
 }
 
