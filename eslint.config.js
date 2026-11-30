@@ -27,5 +27,12 @@ export default tseslint.config(
       'no-unused-vars': 'off',
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
     },
+  },
+  {
+    files: ['src/utils.ts'],
+    rules: {
+      // Cho phép chữ ký debounce bắt buộc của đề bài: debounce<T extends (...args: any[]) => void>
+      '@typescript-eslint/no-explicit-any': ['error', { ignoreRestArgs: true }],
+    },
   }
 );
