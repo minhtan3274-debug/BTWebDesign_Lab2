@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/utils.test.ts","./src/utils.ts","./src/components/createtaskmodal.tsx","./src/components/header.tsx","./src/components/kanbancolumn.tsx","./src/components/searchandfilter.tsx","./src/components/taskcard.tsx","./src/components/taskmodal.tsx","./src/context/taskcontext.tsx","./src/context/usetasks.ts","./src/pages/detailpage.tsx","./src/pages/listpage.tsx"],"version":"5.9.3"}

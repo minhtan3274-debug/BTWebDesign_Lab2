@@ -9,8 +9,8 @@ import { CreateTaskModal } from '../components/CreateTaskModal';
 
 const COLUMNS: { status: TaskStatus; title: string }[] = [
   { status: 'TODO', title: 'Cần làm (To Do)' },
-  { status: 'IN_PROGRESS', title: 'Đang làm (In Progress)' },
-  { status: 'REVIEW', title: 'Đang duyệt (Review)' },
+  { status: 'IN_PROGRESS', title: 'Đang thực hiện (In Progress)' },
+  { status: 'REVIEW', title: 'Đang xem xét (Review)' },
   { status: 'DONE', title: 'Hoàn thành (Done)' },
 ];
 
@@ -113,15 +113,19 @@ export const ListPage: React.FC = () => {
                 key={col.status}
                 type="button"
                 onClick={() => setActiveMobileColumn(col.status)}
-                className={`py-2 px-2.5 rounded-lg text-xs font-bold transition flex items-center justify-between ${
+                className={`min-h-[44px] py-2 px-2.5 rounded-lg text-xs font-bold transition flex items-center justify-between gap-1.5 text-left ${
                   isActive
                     ? 'bg-brand-600 text-white shadow-sm'
-                    : 'text-slate-600 hover:bg-slate-100'
+                    : 'text-slate-700 hover:bg-slate-100'
                 }`}
                 aria-label={`Chuyển xem cột ${col.title}`}
               >
-                <span className="truncate">{col.title.split(' ')[0]}</span>
-                <span className={`text-[10px] px-1.5 py-0.5 rounded-full ${isActive ? 'bg-white/20' : 'bg-slate-200'}`}>
+                <span className="min-w-0 flex-1 leading-snug break-words">{col.title}</span>
+                <span
+                  className={`shrink-0 text-[10px] px-1.5 py-0.5 rounded-full ${
+                    isActive ? 'bg-white/20 text-white' : 'bg-slate-200 text-slate-700'
+                  }`}
+                >
                   {count}
                 </span>
               </button>
